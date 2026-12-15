@@ -15,12 +15,12 @@ It needs a DualSense and larp (not Darner), with larp's adaptive triggers on (`L
 
 ## Install
 
-In [Ignition](https://github.com/zro-zro-zro-zro/Ignition): Mods tab, Kickback, Install. Updates show up there too; your own settings in `Kickback.user.ini` stay as they are.
+In [Ignition](https://github.com/femurfracture/Ignition): Mods tab, Kickback, Install. Updates show up there too; your own settings in `Kickback.user.ini` stay as they are.
 
 By hand:
 
 1. Install [VISE](https://github.com/letilav0/VISE) into larp's `bin` folder (next to `larp.exe`).
-2. Take the zip from [Releases](https://github.com/zro-zro-zro-zro/Kickback/releases) and copy its `plugins` folder into `bin\`.
+2. Take the zip from [Releases](https://github.com/femurfracture/Kickback/releases) and copy its `plugins` folder into `bin\`.
 3. Start the game with the DualSense connected.
 
 Press **0** in game to turn the mod on and off and compare.
